@@ -1,0 +1,6 @@
+# Plain static HTML site (no framework, no package manager).
+# The pages live in templates/ and reference assets as ../static/..., so the
+# build copies the HTML to the root of dist/ and static/ alongside it.
+[build]
+  command = "rm -rf dist && mkdir -p dist && cp templates/*.html dist/ && cp -r static dist/static"
+  publish = "dist"
